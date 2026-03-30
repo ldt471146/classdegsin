@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/fitness_test?useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 8080
+device:
+  auth-enabled: true
+  secrets:
+    treadmill-001: demo-secret-001
+    jump-001: demo-secret-002
+app:
+  upload:
+    avatar-dir: uploads/avatars
+  ai:
+    bigmodel:
+      api-key: 8c2a37f11b61461198d0a085d73ae979.KIBdtcr6Wa4npTeS
+      model: GLM-4-Flash-250414
+      base-url: https://open.bigmodel.cn/api/paas/v4/chat/completions

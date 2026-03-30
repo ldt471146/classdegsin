@@ -1,0 +1,10 @@
+.ace-tool/
+.idea/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+uploads/
+*.log
+backend/temp-8081.log
+backend/run-8080.log
+frontend/temp-dev.log
